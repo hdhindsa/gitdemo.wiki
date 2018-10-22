@@ -1,0 +1,29 @@
+Use Case Name: AddGeoLocation
+
+Participating Actors： User (patient), MediTrack
+
+Goal: to add a Geo Location to a particular record
+
+Trigger: User clicks 'add GPS' button
+
+Precondition: User has a record in the list of records to add a Geo location to
+
+Postcondition: The Geo Location is added to the selected record
+
+Basic Flow:
+1. User chooses to add a geo location to a record.
+2. User clicks the 'add GPS' button
+3. User selects a point on the map to add as the Geo Location.
+4. The selected point is added as the Geo location for the record
+
+Exceptions:                                                                                             
+6. User does not select a point on the map                                                                       
+6.1 MediTrack informs the user that a location has not been selected.                                               
+
+Constraints:
+User can only attach one Geo Location for a record
+
+Related Artifacts:                                                                                                 
+US 10.01.01
+
+
